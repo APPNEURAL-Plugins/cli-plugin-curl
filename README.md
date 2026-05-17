@@ -1,4 +1,4 @@
-# @appneural/plugin-curl
+# @appneural/cli-plugin-curl
 
 plugin-curl plugin for APPNEURAL CLI
 

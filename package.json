@@ -1,5 +1,5 @@
 {
-  "name": "@appneural/plugin-curl",
+  "name": "@appneural/cli-plugin-curl",
   "version": "0.0.1",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -20,10 +20,17 @@
     "access": "public"
   },
   "description": "plugin-curl plugin for APPNEURAL CLI",
-  "keywords": ["appneural", "plugin", "plugin-curl"],
+  "keywords": [
+    "appneural",
+    "plugin",
+    "cli-plugin-curl"
+  ],
   "author": "APPNEURAL",
   "license": "MIT",
-  "files": ["dist", "README.md"],
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "devDependencies": {
     "@types/node": "^24.10.1",
     "typescript": "^5.6.3"
